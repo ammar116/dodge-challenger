@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+* {
+    font-family: 'Roboto', serif;
+    margin: 10px;
+}
+
+#part1 {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffff83;
+}
+#part1 * {
+    flex: 1;
+}
+#part1 #upper-part {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #d7d761;
+}
+#part1 #upper-part *{
+    flex: 1;
+}
+#part1 #upper-part p{
+
+    flex: 2;
+}
+
+#part1 #upper-part #header-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#part1 #upper-part #header-list * {
+    flex: 1;
+}
+
+#part1 #lower-part {
+    display: flex;
+    flex-wrap: wrap;
+}
+#part1 #lower-part * {
+    flex: 1;
+}
+#part1 #lower-part #image {
+    width: auto;
+    height: auto;
+    max-width: 300px;
+    max-height: 300px;
+    min-width: 200px;
+}
+#part1 #lower-part #slogan #btn {
+    border-radius: 3px;
+    background-color: #83833c;
+    border: 0px;
+    padding: 5px;
+    width: fit-content;
+}
+
+#part2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffff83;
+}
+#part2 * {
+    flex: 1;
+    
+}
+#part2 #pics {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color:#d7d761;
+}
+#part2 #pics *{
+    flex: 1;
+}
+#part2 #pics .pic-cont .pic {
+    height: 100px;
+    max-width: 160px;
+}
+#part2 #pics .pic-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #baba00;
+
+}
+
+#part2 #pics .pic-cont *{
+    flex: 1;
+
+}
+#part3 {
+    padding:50px;
+    height: auto;
+    width: auto;
+    background-color: #ffff83;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#part3 #al-motanabi {
+    padding-right: 100px;
+}
+
+#part4 {
+    background-color: #d7d761;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#part4 #container {
+    background-color: #ffff83;
+    border-radius: 4px;
+    height: fit-content;
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+#part4 #container * {
+    flex: 1;
+}
+
+#part4 #container #text {
+    flex: 2;
+
+}
+#part4 #container button {
+    background-color: #cbcb7a;
+    border: #baba00 solid 1px;
+    width: 60%;
+    height: 60%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#part5 {
+    background: #ffff83;
+    display: flex;
+    justify-content: center;
+}
+#part5 #text a {
+    color: #83833c;
+}
+#part5 #text a:hover {
+    color: #dfdfb0;
+}
